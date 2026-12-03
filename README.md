@@ -5,7 +5,7 @@
 
 - 🔭 I’m currently working on [Matera](https://www.matera.com)
 
-- 🌱 I’m currently learning **Python, AWS, Teraform...**
+- 🌱 I’m currently learning **Python, Github Actions e Gitops (ArgoCD)**
 
 - 📫 How to reach me **vinicius.redes2011@gmail.com**
 
